@@ -1,11 +1,8 @@
-# NVIDIA-driver-and-CUDA-installation
-Shows how to install NVIDIA driver and CUDA in Linux
+# NVIDIA Driver and CUDA installation (Linux)
 
 
 ### CUDA installation
-Follow the instructions at: https://developer.nvidia.com/cuda-downloads
-
-</br>
+Follow the instructions at: https://developer.nvidia.com/cuda-downloads </br>
 
 Now you need to add CUDA to the path (just like adding environment variables in Windows):<br>
 
